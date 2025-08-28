@@ -1,1 +1,17 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+@layer base {
+  body {
+    font-family: var(--font-manrope), system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-[1312px] mx-auto px-4;
+  }
+
+  .text-link {
+    @apply text-sm font-medium;
+  }
+}
